@@ -4,13 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="e6070bc8-5671-4845-aa94-cebfb7e6af22" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/Week8_Visualisation.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Plots.py" afterDir="false" />
+    <list default="true" id="e6070bc8-5671-4845-aa94-cebfb7e6af22" name="Changes" comment="Activity 1_Plots">
+      <change afterPath="$PROJECT_DIR$/plots2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/plots3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/plots4.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Plots.py" beforeDir="false" afterPath="$PROJECT_DIR$/Plots1.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -43,6 +41,10 @@
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "Python.Plots.executor": "Run",
+    "Python.Plots1.executor": "Run",
+    "Python.plots2.executor": "Run",
+    "Python.plots3.executor": "Run",
+    "Python.plots4.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "git-widget-placeholder": "main",
@@ -69,14 +71,31 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1765579612494</updated>
-      <workItem from="1765579613579" duration="1027000" />
+      <workItem from="1765579613579" duration="3329000" />
     </task>
+    <task id="LOCAL-00001" summary="Activity 1_Plots">
+      <option name="closed" value="true" />
+      <created>1765580664413</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1765580664413</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
   </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Activity 1_Plots" />
+    <option name="LAST_COMMIT_MESSAGE" value="Activity 1_Plots" />
+  </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/Week8_Visualisation$plots4.coverage" NAME="plots4 Coverage Results" MODIFIED="1765582707951" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Week8_Visualisation$Plots1.coverage" NAME="Plots1 Coverage Results" MODIFIED="1765581398504" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/Week8_Visualisation$Plots.coverage" NAME="Plots Coverage Results" MODIFIED="1765580340090" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Week8_Visualisation$plots2.coverage" NAME="plots2 Coverage Results" MODIFIED="1765581473971" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Week8_Visualisation$plots3.coverage" NAME="plots3 Coverage Results" MODIFIED="1765582045233" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
   </component>
 </project>
